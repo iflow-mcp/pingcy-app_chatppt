@@ -1,9 +1,9 @@
 [project]
-name = "app_chatppt"
+name = "iflow-mcp_pingcy_app_chatppt"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.11"
 dependencies = [
     "asyncpg>=0.30.0",
     "browser-use>=0.1.24",
@@ -32,3 +32,6 @@ dependencies = [
     "uvicorn>=0.34.3",
     "websockets>=15.0.1",
 ]
+
+[project.scripts]
+mcp_ppt_server = "src.mcp_ppt_server:main"

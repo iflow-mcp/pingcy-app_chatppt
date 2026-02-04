@@ -12,11 +12,6 @@ import logging
 from contextlib import asynccontextmanager
 import argparse
 
-# 添加src目录到Python路径
-current_dir = Path(__file__).parent
-src_dir = current_dir / "src"
-sys.path.insert(0, str(src_dir))
-
 # MCP FastMCP导入
 from mcp.server.fastmcp.server import FastMCP, Context
 
